@@ -1,0 +1,40 @@
+# ===== Keil MDK 编译产物 =====
+*.uvguix.*
+*.scvd
+*.bak
+*.dep
+*.crf
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.htm
+*.build_log.htm
+Objects/
+Listings/
+DebugConfig/
+RTE/
+
+# ===== 编译输出目录 =====
+build/
+Debug/
+Release/
+MDK-ARM/*/Objects/
+MDK-ARM/*/Listings/
+
+# ===== 编辑器 =====
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== 系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== 本地配置（如果你后来拆了 config.h）=====
+# Core/Inc/app_config.h
